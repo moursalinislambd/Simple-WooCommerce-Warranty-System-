@@ -14,7 +14,6 @@
  * Requires PHP: 7.2
  * Tested up to: 6.4
  * Requires Plugins: woocommerce
- * 
  * WooCommerce Warranty System
  * Copyright (c) 2016-2026 OnexusDev
  * 
